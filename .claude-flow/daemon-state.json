@@ -1,41 +1,41 @@
 {
   "running": true,
-  "startedAt": "2026-02-28T15:35:31.515Z",
+  "startedAt": "2026-02-28T15:51:42.656Z",
   "workers": {
     "map": {
-      "runCount": 46,
-      "successCount": 46,
+      "runCount": 47,
+      "successCount": 47,
       "failureCount": 0,
-      "averageDurationMs": 1.1739130434782608,
-      "lastRun": "2026-02-28T15:35:31.529Z",
-      "nextRun": "2026-02-28T15:35:31.515Z",
+      "averageDurationMs": 1.1914893617021276,
+      "lastRun": "2026-02-28T15:51:42.667Z",
+      "nextRun": "2026-02-28T15:51:42.656Z",
       "isRunning": false
     },
     "audit": {
-      "runCount": 40,
+      "runCount": 41,
       "successCount": 0,
-      "failureCount": 40,
+      "failureCount": 41,
       "averageDurationMs": 0,
-      "lastRun": "2026-02-28T14:41:03.451Z",
-      "nextRun": "2026-02-28T15:37:31.520Z",
+      "lastRun": "2026-02-28T15:42:31.525Z",
+      "nextRun": "2026-02-28T15:53:42.657Z",
       "isRunning": false
     },
     "optimize": {
-      "runCount": 31,
+      "runCount": 32,
       "successCount": 0,
-      "failureCount": 31,
+      "failureCount": 32,
       "averageDurationMs": 0,
-      "lastRun": "2026-02-28T14:43:03.464Z",
-      "nextRun": "2026-02-28T15:39:31.520Z",
+      "lastRun": "2026-02-28T15:44:31.524Z",
+      "nextRun": "2026-02-28T15:59:31.524Z",
       "isRunning": false
     },
     "consolidate": {
-      "runCount": 21,
-      "successCount": 21,
+      "runCount": 22,
+      "successCount": 22,
       "failureCount": 0,
-      "averageDurationMs": 0.6190476190476191,
-      "lastRun": "2026-02-28T14:41:03.452Z",
-      "nextRun": "2026-02-28T15:41:31.520Z",
+      "averageDurationMs": 0.6363636363636364,
+      "lastRun": "2026-02-28T15:42:31.531Z",
+      "nextRun": "2026-02-28T16:12:31.531Z",
       "isRunning": false
     },
     "testgaps": {
@@ -44,7 +44,7 @@
       "failureCount": 25,
       "averageDurationMs": 0,
       "lastRun": "2026-02-28T14:37:03.441Z",
-      "nextRun": "2026-02-28T15:43:31.520Z",
+      "nextRun": "2026-02-28T15:59:42.657Z",
       "isRunning": false
     },
     "predict": {
@@ -131,5 +131,5 @@
       }
     ]
   },
-  "savedAt": "2026-02-28T15:35:31.529Z"
+  "savedAt": "2026-02-28T15:51:42.667Z"
 }
