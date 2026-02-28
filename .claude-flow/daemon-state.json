@@ -8,15 +8,15 @@
       "failureCount": 0,
       "averageDurationMs": 1.1914893617021276,
       "lastRun": "2026-02-28T15:51:42.667Z",
-      "nextRun": "2026-02-28T15:51:42.656Z",
+      "nextRun": "2026-02-28T16:06:42.668Z",
       "isRunning": false
     },
     "audit": {
-      "runCount": 41,
+      "runCount": 42,
       "successCount": 0,
-      "failureCount": 41,
+      "failureCount": 42,
       "averageDurationMs": 0,
-      "lastRun": "2026-02-28T15:42:31.525Z",
+      "lastRun": "2026-02-28T15:58:42.662Z",
       "nextRun": "2026-02-28T15:53:42.657Z",
       "isRunning": false
     },
@@ -131,5 +131,5 @@
       }
     ]
   },
-  "savedAt": "2026-02-28T15:51:42.667Z"
+  "savedAt": "2026-02-28T15:58:42.662Z"
 }
